@@ -1,0 +1,13 @@
+[package]
+name = "systemr"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+async-trait = "0.1.89"
+rustix = "1.1.2"
+serde = { version = "1.0.225", features = ["derive"] }
+serde_yml = "0.0.12"
+tasksitter = "0.1.5"
+tokio = { version = "1.47.1", features = ["full"] }
+toml = { version = "0.9.7", features = ["serde"] }

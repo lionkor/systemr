@@ -1,0 +1,6 @@
+Service:
+  Command: asdhasjdashd "Hi, "
+  User: lion
+  Needs:
+    - service2
+    - service3
